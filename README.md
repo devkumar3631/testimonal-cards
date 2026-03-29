@@ -6,7 +6,7 @@ This project is inspired by a challenge from roadmap.sh and focuses on layout sy
 ---
 
 ## Live Demo
-https://your-live-demo-link.com
+https://devkumar3631.github.io/testimonal-cards/
 
 ---
 
